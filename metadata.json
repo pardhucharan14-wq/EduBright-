@@ -1,0 +1,6 @@
+{
+  "name": "EduSpark",
+  "description": "EduSpark – Learn Smarter. Grow Better. Build Your Future. India-wide Classes 1-10 Education Hub across CBSE, ICSE & State Boards, unified EduSpark AI voice and vision companion, Money Matters, Life Skills, Future Tech, Daily Challenges, and Student Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
